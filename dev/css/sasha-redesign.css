@@ -15,6 +15,23 @@ body.sasha-page { margin: 0; height: auto; color: #382d27; background: #fff2d9; 
 .sasha-masthead { display: flex; align-items: center; justify-content: center; min-height: 150px; position: relative; padding: 18px 100px;
   background: #b83c1a url('/media/sasha/SashaBannerBackground2.png') center / cover; }
 .sasha-masthead .home-link { position: absolute; left: max(18px, calc((100% - 1180px) / 2)); top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 76px; min-height: 48px; }
+/* Restore the original selected arrow and 10-degree hover tilt.
+   Keep translateY so the positioned link stays vertically centered. */
+.sasha-masthead .home-link::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  background: url('/media/sasha/SashaBackArrowSelected.png') center / 100% 100% no-repeat;
+}
+.sasha-masthead .home-link:focus-visible { transform: translateY(-50%) rotate(10deg); }
+.sasha-masthead .home-link:focus-visible img { opacity: 0; }
+.sasha-masthead .home-link:focus-visible::after { opacity: 1; }
+@media (hover: hover) and (pointer: fine) {
+  .sasha-masthead .home-link:hover { transform: translateY(-50%) rotate(10deg); }
+  .sasha-masthead .home-link:hover img { opacity: 0; }
+  .sasha-masthead .home-link:hover::after { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sasha-masthead .home-link:is(:hover, :focus-visible) { transform: translateY(-50%); }
+}
 .sasha-wordmark { width: min(360px, 100%); max-height: 116px; object-fit: contain; }
 .sasha-main { max-width: 1180px; margin: 0 auto; padding: 48px 32px 64px; }
 .sasha-hero { display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: 48px; padding-bottom: 48px; }
@@ -68,13 +85,13 @@ body.sasha-page { margin: 0; height: auto; color: #382d27; background: #fff2d9; 
   .sasha-actions { gap: 10px; }
   .paper-link { padding: 12px 16px; }
   .reader-invitation { gap: 10px; }
-  .reader-storyteller { width: 82px; height: 96px; }
+  .reader-storyteller { width: 45vw; height: auto; margin: 0 auto; }
   .reader-sheet { padding: 5px; box-shadow: 3px 4px 0 #d1bea1; }
   .reader-controls { gap: 4px; }
   .reader-arrow { padding: 6px; min-width: 50px; }
   .reader-arrow img { width: 44px; }
   .reader-center p { font-size: 16px; }
-  .reader-enlarge { font-size: 16px !important; padding: 10px; }
+  .reader-enlarge, .reader-larger-hint, .reader-dialog { display: none; }
   .sasha-about { margin-top: 28px; }
   .sasha-purchase { padding: 20px; }
   .reader-dialog { padding: 10px; }
