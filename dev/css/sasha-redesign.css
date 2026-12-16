@@ -45,7 +45,7 @@ body.sasha-page { margin: 0; height: auto; color: #382d27; background: #fff2d9; 
 .sasha-about .about-copy { margin-top: 18px; }
 .sasha-purchase { margin-top: 36px; padding: 28px; background: #f1ddb3; border-radius: 8px 4px 12px 6px; }
 .sasha-purchase p:last-child { margin-bottom: 0; }
-.sasha-steps { height: 92px; background: #b83c1a url('/media/sasha/FooterSteps.gif') center / auto 100% repeat-x; }
+.sasha-steps { height: 92px; background: #b83c1a url('/media/sasha/FooterSteps.gif') center / cover no-repeat; }
 .sasha-page footer { height: auto; padding: 16px; text-align: center; background: #f1ddb3; }
 .sasha-page footer h3 { margin: 0; font: 13px/1.5 Georgia, serif; color: #382d27; }
 .reader-dialog { width: 96vw; max-width: 1400px; max-height: 96vh; max-height: 96dvh; padding: 16px; border: 2px solid #483527; background: #fff5df; color: #382d27; overflow: auto; }
