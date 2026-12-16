@@ -18,10 +18,13 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <script src="/dev/js/editorialIllustration.js"></script>
 
+    <!-- Mobile overrides must follow the existing stylesheets. -->
+    <link rel="stylesheet" href="/dev/css/mobile.css">
+    <script src="/dev/js/mobile.js" defer></script>
 </head>
-<body class="full-width">
+<body class="full-width" data-page="editorial">
     <div id="TopBar" class="full-width">
-        <a href="/index.html"><img src="/media/editorialIllustration/backScissors.png" id="Back"></a> 
+        <a href="/index.html"><img src="/media/editorialIllustration/backScissors.png" id="Back" alt="Back to home"></a> 
         <div id="EITitle"><img src="/media/editorialIllustration/EditorialIllustrationTitle.png"></div>
     </div>
     <div id="SliderContainer" class="full-width">
@@ -50,6 +53,6 @@
             <p id="Description"></p>
         </div>
     </div>
-</body>
 <footer><h3>© 2026 Itai Almor. All Rights Reserved.</h3></footer>
+</body>
 </html>
