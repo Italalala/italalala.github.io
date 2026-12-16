@@ -21,9 +21,12 @@
     <script src="/dev/js/drawingsData.js"></script>
     <script src="/dev/js/drawings.js"></script>
 
+    <!-- Mobile overrides must follow the existing stylesheets. -->
+    <link rel="stylesheet" href="/dev/css/mobile.css">
+    <script src="/dev/js/mobile.js" defer></script>
 </head>
-<body class="full-width">
-   <a id="Back" href="/index.html"></a><div id="TopBar" class="transparent"></div>
+<body class="full-width" data-page="drawings">
+   <a id="Back" aria-label="Back to home" href="/index.html"></a><div id="TopBar" class="transparent"></div>
     <div id="MiddleBlock">
         <div id="LeftBar" class="transparent"></div>
         <div id="CenterSpace">
@@ -32,8 +35,8 @@
                     <h1>0</h1>
                 </div>
                 <div id="ArrowsContainer">
-                    <img class="arrow backward clickable" id="LeftArrow" src="/media/miscDrawings/LeftArrow.png">
-                    <img class="arrow forward clickable" id="RightArrow" src="/media/miscDrawings/RightArrow.png">
+                    <img class="arrow backward clickable" id="LeftArrow" role="button" tabindex="0" alt="Previous artwork" src="/media/miscDrawings/LeftArrow.png">
+                    <img class="arrow forward clickable" id="RightArrow" role="button" tabindex="0" alt="Next artwork" src="/media/miscDrawings/RightArrow.png">
                 </div>
             </div>
             <div id="PresentationSpace">
@@ -44,6 +47,6 @@
         <div id="RightBar" class="transparent"></div>
     </div>
     <div id="BottomBar" class="transparent"></div>
-</body>
 <footer><h3>© 2026 Itai Almor. All Rights Reserved.</h3></footer>
+</body>
 </html>
