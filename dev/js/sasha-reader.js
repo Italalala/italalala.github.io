@@ -20,9 +20,10 @@
   var zoom = document.getElementById('zoom-page');
   var canvas = document.getElementById('dialog-canvas');
   var oldOverflow = '';
+  var mobileView = window.matchMedia('(max-width: 700px)');
   function url(page) { return '/media/sasha/SashaWeb-' + page + '.jpg'; }
   function label(page) {
-    return (page === 0 || page === total - 1 ? 'Cover' : 'Page ' + page) + ' · ' + (page + 1) + ' of ' + total;
+    return 'Page ' + (page + 1) + ' of ' + total;
   }
   function message(text) { status.textContent = text; dialogStatus.textContent = text; }
   function controls() {
@@ -45,7 +46,7 @@
     page = Math.max(0, Math.min(total - 1, page));
     requested = page; var request = ++ticket;
     controls(); retry.hidden = true; sheet.setAttribute('aria-busy', 'true');
-    message('Opening ' + (page === 0 || page === total - 1 ? 'the cover' : 'page ' + page) + '…');
+    message('Opening ' + label(page).toLowerCase() + '…');
     var candidate = new Image(), settled = false;
     var timeout = setTimeout(fail, 15000);
     function fail() {
@@ -74,12 +75,17 @@
   dialogNext.addEventListener('click', function () { show(requested + 1); });
   retry.addEventListener('click', function () { show(failedPage); });
   document.getElementById('enlarge-page').addEventListener('click', function () {
+    if (mobileView.matches) return;
     if (typeof dialog.showModal !== 'function') { window.open(image.src, '_blank', 'noopener'); return; }
     syncDialog(); oldOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden'; dialog.showModal();
   });
   document.getElementById('close-reader').addEventListener('click', function () { dialog.close(); });
   dialog.addEventListener('close', function () { document.body.style.overflow = oldOverflow; resetZoom(); });
+  // Release the modal and scroll lock when a desktop window becomes mobile-sized.
+  mobileView.addEventListener('change', function () {
+    if (mobileView.matches && dialog.open) dialog.close();
+  });
   zoom.addEventListener('click', function () {
     var active = canvas.classList.toggle('is-zoomed');
     zoom.setAttribute('aria-pressed', String(active)); zoom.textContent = active ? 'Fit page' : 'Zoom in';
