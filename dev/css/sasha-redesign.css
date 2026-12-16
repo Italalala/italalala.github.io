@@ -80,3 +80,6 @@ body.sasha-page { margin: 0; height: auto; color: #382d27; background: #fff2d9; 
   .reader-dialog { padding: 10px; }
   .dialog-toolbar { top: -10px; }
 }
+#dialog-title{
+  font: 700 19px / 1.25 Handwritten, Georgia, serif;
+}
