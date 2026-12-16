@@ -1,0 +1,174 @@
+/* Itai Almor: responsive additions. Load AFTER all original stylesheets.
+   Requires the data-page attribute shown in the supplied HTML files.
+   Original artwork, fonts, colors and desktop layout are retained. */
+body[data-page] :where(a, [role="button"]):focus-visible {
+  outline: 3px solid #666699;
+  outline-offset: 4px;
+}
+body[data-page] [role="button"] { cursor: pointer; }
+
+@media (max-width: 900px) {
+  body[data-page], body[data-page] *, body[data-page] *::before,
+  body[data-page] *::after { box-sizing: border-box; }
+  body[data-page] { height: auto; min-height: 100%; }
+  body[data-page] img { max-width: 100%; }
+  body[data-page] :where(a, [role="button"]) { touch-action: manipulation; }
+  body[data-page] footer { height: auto; padding: 12px; line-height: 1.4; }
+  body[data-page] footer h3 { overflow-wrap: anywhere; }
+
+  /* HOMEPAGE: two pairs per row, with the last tea/label pair centered.
+     Original icon and label IDs remain intact for homepage.js. */
+  [data-page="home"] #Banner { height: 38px; }
+  [data-page="home"] #Banner img { display: block; object-fit: cover; }
+  [data-page="home"] #HomePage {
+    height: auto; min-height: calc(100svh - 38px);
+    padding-top: 12px; background-size: auto 100%;
+  }
+  [data-page="home"] #HomeTopHalf { height: auto; }
+  [data-page="home"] #HeartContainer {
+    position: relative; top: auto; left: auto; width: 76px; height: 76px;
+    margin: 0 auto 4px;
+  }
+  [data-page="home"] #Heart { width: 48px; }
+  [data-page="home"] #Menu {
+    float: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: calc(100% - 32px); max-width: 640px; height: auto;
+    margin: 0 auto; gap: 0 12px; background: none;
+  }
+  [data-page="home"] #MenuIcons, [data-page="home"] #MenuLabels { display: contents; }
+  [data-page="home"] #Menu a {
+    display: flex; align-items: center; justify-content: center;
+    min-width: 0; min-height: 48px;
+  }
+  [data-page="home"] #MenuIcons a {
+    height: clamp(106px, 28vw, 180px);
+    background: url('/media/homepage/plantshelfLine.png') center bottom / 100% auto no-repeat;
+  }
+  [data-page="home"] #MenuLabels a { height: clamp(140px, 40vw, 200px); margin-bottom: 14px; }
+  [data-page="home"] #Menu img { display: block; width: 100%; height: 100%; object-fit: contain; margin: 0; }
+  [data-page="home"] #MenuIcons a:nth-child(1) { grid-area: 1 / 1; }
+  [data-page="home"] #MenuIcons a:nth-child(2) { grid-area: 1 / 2; }
+  [data-page="home"] #MenuLabels a:nth-child(1) { grid-area: 2 / 1; }
+  [data-page="home"] #MenuLabels a:nth-child(2) { grid-area: 2 / 2; }
+  [data-page="home"] #MenuIcons a:nth-child(3) { grid-area: 3 / 1; }
+  [data-page="home"] #MenuIcons a:nth-child(4) { grid-area: 3 / 2; }
+  [data-page="home"] #MenuLabels a:nth-child(3) { grid-area: 4 / 1; }
+  [data-page="home"] #MenuLabels a:nth-child(4) { grid-area: 4 / 2; }
+  [data-page="home"] #MenuIcons a:nth-child(5) { grid-area: 5 / 1 / 6 / 3; width: 50%; justify-self: center; }
+  [data-page="home"] #MenuLabels a:nth-child(5) { grid-area: 6 / 1 / 7 / 3; width: 50%; justify-self: center; }
+  [data-page="home"] #HomeBottomHalf {
+    position: relative; top: auto; width: 100%; margin-top: 12px; padding: 16px 0 24px;
+    background-position: center bottom; background-size: auto 100%;
+  }
+  [data-page="home"] #Avatar { display: block; float: none; width: 96%; margin: 0 auto; }
+  [data-page="home"] #Footer {
+    float: none; width: 100%; height: auto; margin: 12px 0 0;
+    padding: 0 20px; gap: 20px; align-items: center;
+  }
+  [data-page="home"] #Name { width: 46%; max-width: 210px; margin: 0; }
+  [data-page="home"] #BioLink { width: 90px; min-height: 48px; object-fit: contain; margin: 0; }
+  [data-page="home"] #LoveWinsBackground { position: fixed; inset: 0; height: 100%; z-index: 20; background: #000e; }
+  [data-page="home"] #LoveWinsBorder { display: none; }
+  [data-page="home"] #LoveWinsContainer { inset: 16px; width: auto; height: auto; margin: 0; }
+  [data-page="home"] #CloseGif { position: absolute; top: 0; left: 0; margin: 0; min-height: 48px; padding: 12px; }
+  [data-page="home"] #NextGif { position: absolute; right: 0; bottom: 0; float: none; width: 64px; height: 56px; }
+
+  /* DRAWINGS: retain every generated thumbnail in four scrollable strips.
+     !important overrides inline dimensions written by the existing script. */
+  [data-page="drawings"] #Back {
+    position: relative; display: block; top: auto; left: auto;
+    width: 100px; height: 56px; margin: 8px 12px; background-size: contain;
+  }
+  [data-page="drawings"] #MiddleBlock {
+    display: flex; flex-direction: column; width: 100%; height: auto; padding: 0 12px; margin: 0;
+  }
+  [data-page="drawings"] :is(#TopBar, #LeftBar, #RightBar, #BottomBar) {
+    display: flex; flex-direction: row; flex-wrap: nowrap; justify-content: flex-start;
+    width: 100%; height: auto; min-height: 0; margin: 0; padding: 8px;
+    gap: 10px; overflow-x: auto; overscroll-behavior-x: contain;
+  }
+  [data-page="drawings"] :is(#TopBar, #LeftBar, #RightBar, #BottomBar):empty { display: none; }
+  [data-page="drawings"] .drawing-icon-container { flex: 0 0 60px; width: 60px !important; height: 60px !important; }
+  [data-page="drawings"] .drawing-icon { width: 100% !important; height: 100% !important; object-fit: contain; }
+  [data-page="drawings"] #CenterSpace { order: -1; flex-direction: column; width: 100%; height: auto; min-width: 0; }
+  [data-page="drawings"] #ControlsBlock { width: 100%; flex-direction: row; align-items: center; padding: 4px 10px; }
+  [data-page="drawings"] #Counter { width: auto; height: auto; }
+  [data-page="drawings"] #ArrowsContainer { width: auto; gap: 12px; }
+  [data-page="drawings"] #ArrowsContainer img { width: 56px; height: 48px; object-fit: contain; }
+  [data-page="drawings"] #PresentationSpace { width: 100%; min-width: 0; max-height: none; padding: 12px; }
+  [data-page="drawings"] #MainDrawing { width: auto; max-width: 100%; height: auto; max-height: 65svh; object-fit: contain; }
+  [data-page="drawings"] #InfoLine { align-self: stretch; padding-top: 12px; font-size: 18px; overflow-wrap: anywhere; }
+
+  /* Shared illustrated headers; no selector leaks between gallery pages. */
+  :is([data-page="paintings"], [data-page="comfort"], [data-page="editorial"]) #TopBar {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 12px;
+  }
+  :is([data-page="paintings"], [data-page="comfort"], [data-page="editorial"]) #TopBar a {
+    position: static; display: flex; align-items: center; width: 70px; min-height: 48px; margin: 0;
+  }
+  :is([data-page="paintings"], [data-page="comfort"], [data-page="editorial"]) #Back { display: block; width: 100%; margin: 0; }
+  [data-page="paintings"] #PaintingTitle,
+  [data-page="comfort"] #ComfortandFlamesTitle,
+  [data-page="editorial"] #EITitle { width: calc(100% - 90px); max-width: 390px; }
+
+  /* PAINTINGS: keep the illustrated houses and window frames. */
+  [data-page="paintings"] #Instructions { width: 100%; padding: 0 12px; font-size: 16px; }
+  [data-page="paintings"] #Everything { position: relative; width: calc(100% - 20px); margin: 12px 10px; border-width: 6px; }
+  [data-page="paintings"] #Timeline { width: 100%; margin: -8% 0 0; padding: 8px; }
+  [data-page="paintings"] .paintings-section { flex-direction: column; }
+  [data-page="paintings"] .paintings-header { width: 60%; align-self: flex-end; margin: 0 0 12px; }
+  [data-page="paintings"] .paintings-grid { width: 100%; margin: 0 0 20px; padding: 18% 10% 10%; }
+  [data-page="paintings"] .painting-container { width: 27%; height: auto !important; aspect-ratio: 1; margin: 3%; }
+  [data-page="paintings"] .window { display: block; }
+  [data-page="paintings"] #Butterfly { pointer-events: none; width: 10%; }
+  [data-page="paintings"] #SpotlightContainer {
+    inset: 0; width: 100% !important; height: 100%; margin: 0; border: 0;
+    padding: 64px 12px 16px; z-index: 30; overflow-y: auto;
+  }
+  [data-page="paintings"] #CloseSpotlight { top: 8px; left: 8px; width: 48px; height: 48px; object-fit: contain; }
+  [data-page="paintings"] #SpotlightImage { height: 70svh; margin: 0; background-repeat: no-repeat; }
+  [data-page="paintings"] #SpotlightDetails { position: static; width: 100%; font-size: 18px; overflow-wrap: anywhere; }
+
+  /* SASHA: full-width reading, controls underneath, aligned page crossfade. */
+  [data-page="sasha"] #TopBar { height: 110px; padding: 12px; gap: 16px; }
+  [data-page="sasha"] #Back { flex: 0 0 68px; height: 56px; margin: 0; background-size: contain; background-position: center; }
+  [data-page="sasha"] #Title { flex: 1; width: auto; height: 80px; margin: 0; background-size: contain; background-position: center; }
+  [data-page="sasha"] #Description { width: 100%; margin: 0; padding: 16px; flex-direction: column; }
+  [data-page="sasha"] #DescriptionLeft, [data-page="sasha"] #DescriptionRight { width: 100%; padding: 0; font-size: 19px; }
+  [data-page="sasha"] #DescriptionRight h2 { font-size: 21px; padding: 20px; }
+  [data-page="sasha"] #SashaTeaserPage { width: 100%; height: auto; }
+  [data-page="sasha"] #Enjoy { padding: 0 16px; text-align: center; }
+  [data-page="sasha"] #SashaContainer { display: grid; grid-template-columns: 1fr 1fr; width: 100%; margin: 0; padding: 12px; gap: 12px; }
+  [data-page="sasha"] #SashaPageHolder { position: relative; grid-column: 1 / -1; grid-row: 1; width: 100%; min-width: 0; }
+  [data-page="sasha"] #SashaPage { display: block; width: 100%; height: auto; border: 4px solid black; }
+  [data-page="sasha"] #SashaPageFreezer { top: 0; left: 0; width: 100% !important; height: auto !important; border: 4px solid black; pointer-events: none; }
+  [data-page="sasha"] :is(#LeftArrow, #RightArrow) { grid-row: 2; width: 64px; height: 48px; object-fit: contain; justify-self: center; }
+  [data-page="sasha"] #StoryTeller { width: 34%; margin: 16px 0 0; }
+  [data-page="sasha"] #Footer { height: 88px; }
+
+  /* COMFORT & FLAMES: give artworks and handwritten captions room to breathe. */
+  [data-page="comfort"] #TopTag { width: 100%; height: auto; }
+  [data-page="comfort"] #Gallery { padding: 12px; gap: 20px; }
+  [data-page="comfort"] #Gallery > :is(.small, .medium, .large) { width: 100%; }
+  [data-page="comfort"] .gallery-image { margin: 0; padding: 4px; border-width: 4px; height: auto; }
+  [data-page="comfort"] #FruitPaintingText { width: 100%; }
+
+  /* EDITORIAL: scrollable thumbnails, notebook artwork above its caption.
+     These dimensions override the legacy hover-animation inline styles. */
+  [data-page="editorial"] #SliderContainer { padding: 12px; }
+  [data-page="editorial"] #Slider {
+    width: 100%; height: auto !important; min-width: 0; justify-content: flex-start;
+    padding: 12px; gap: 12px; overflow-x: auto; overscroll-behavior-x: contain;
+  }
+  [data-page="editorial"] .thumbnail { flex: 0 0 72px; width: 72px !important; height: 72px !important; object-fit: cover; padding: 0; }
+  [data-page="editorial"] #Spotlight { flex-direction: column; align-items: center; padding: 16px; gap: 16px; }
+  [data-page="editorial"] #SpotlightImage { display: block; width: 100%; height: auto; margin: 0; }
+  [data-page="editorial"] #SpotlightDetails { width: 100%; margin: 0; padding: 16px; text-align: left; overflow-wrap: anywhere; }
+  [data-page="editorial"] #SpotlightDetails br { display: none; }
+  [data-page="editorial"] #Title { margin: 0; font-size: 1.4em; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-page="home"] #Heart { animation: none; }
+  body[data-page] .hover-twitch:hover { transform: none; }
+}
