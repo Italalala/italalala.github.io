@@ -26,7 +26,7 @@ body.sasha-page { margin: 0; height: auto; color: #382d27; background: #fff2d9; 
 .sasha-masthead .home-link:focus-visible img { opacity: 0; }
 .sasha-masthead .home-link:focus-visible::after { opacity: 1; }
 @media (hover: hover) and (pointer: fine) {
-  .sasha-masthead .home-link:hover { transform: rotate(10deg); }
+  .sasha-masthead .home-link:hover { transform: translateY(-50%) rotate(10deg); }
   .sasha-masthead .home-link:hover img { opacity: 0; }
   .sasha-masthead .home-link:hover::after { opacity: 1; width:100%}
 }
