@@ -1,65 +1,82 @@
 <!DOCTYPE html>
-<html lang="en-US" dir="ltr">
-
+<html lang="en-US">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Itai Almor's Homepage:  Artist, Illustrator & Educator">
-    <meta name="keywords" content="Itai, Almor, illustration, portfolio, drawing, illustrator">
-    <title>Itai Almor</title>
-    
-    <link rel="apple-touch-icon" sizes="180x180" href="/media/IconHeart180x180.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/media/IconHeart32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/media/IconHeart16x16.png">
-
-    <link  rel="stylesheet" href="/dev/css/general.css">
-    <link  rel="stylesheet" href="/dev/css/sasha.css">
-
-    
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="/dev/js/homepage.js"></script>
-    <!-- <script src="/dev/js/paintingsData.js"></script> -->
-    <script src="/dev/js/sasha.js"></script>
-
-    <!-- Mobile overrides must follow the existing stylesheets. -->
-    <link rel="stylesheet" href="/dev/css/mobile.css">
-    <script src="/dev/js/mobile.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Sasha &amp; the City of Whispers, illustrated by Itai Almor and written by Sara Van Horn. Read the book and discover the story behind the illustrations.">
+  <title>Sasha &amp; the City of Whispers — Itai Almor</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/media/IconHeart32x32.png">
+  <link rel="stylesheet" href="/dev/css/general.css">
+  <link rel="stylesheet" href="/dev/css/sasha-redesign.css">
+  <script src="/dev/js/sasha-reader.js" defer></script>
 </head>
-<body class="full-width" data-page="sasha">
-    <div id="TopBar" class="full-width">
-        <a id="Back" class="clickable hover-twitch" href="/index.html" aria-label="Back to home"></a>
-        <div id="Title"></div>
-    </div>
-    <div id="Everything">
-        <div id="Description">
-            <div id="DescriptionLeft">
-                <p><strong>Sasha & the City of Whispers </strong>is Itai Almor's first picture book, written by Sara Van Horn and published in 2023 for children age 4-8. It tells the story of a fearless young girl whose penchant for art transforms the world she lives in. With fierce determination, Sasha ventures further than any have before to bring color to her monochromatic and overworked city!
-                <br><br>Sasha is an endearingly stubborn and unstoppably imaginative young artist. She's a fierce, female role model, whose dedication and curiosity will inspire young readers to believe in themselves, pursue their creativity and steward a healthier world.
-                <br><br>Sasha's story is cast in the context of human-caused climate change and the pains of a capitalist world. The desert she lives in is filled with towering piles of trash from a previous society (could it be ours?), and the people working in the factories don't have time for hugs or games or questions, only work, work, work.
-                <br><br>This ecological inflection is present enough to facilitate big conversations between children and grownups about waste, consumption and the planet but subtle enough to not overwhelm any audience. This is a story of hope! Readers will learn that everybody has the power to imagine and create the world they need no matter their size or the loudness of their nay-sayers.
-            </div>
-            <div id="DescriptionRight">
-                <img id="SashaTeaserPage" src="/media/sasha/SashaWeb-13.jpg">
-                <h2>Purchase your own copy in hardcover or paperback from <a href="https://www.amazon.com/Sasha-City-Whispers-Sara-Horn/dp/B0BWD6CRCW/ref=tmm_hrd_swatch_0" target="_blank">Amazon</a>, or better yet, ask your favorite local bookstore to order you a copy!</h2>
-            </div>
+<body class="sasha-page">
+  <header class="sasha-masthead">
+    <a class="home-link" href="/index.html" aria-label="Back to Itai Almor's homepage"><img src="/media/sasha/SashaBackArrow.png" alt="" width="76" height="48"></a>
+    <img class="sasha-wordmark" src="/media/sasha/SashaTitleDark.png" alt="Sasha" width="1283" height="422">
+  </header>
+  <main class="sasha-main">
+    <section class="sasha-hero" aria-labelledby="book-title">
+      <img class="sasha-cover" src="/media/sasha/SashaWeb-0.jpg" alt="Cover of Sasha and the City of Whispers" width="1024" height="791" fetchpriority="high">
+      <div>
+        <p class="sasha-eyebrow">A picture book for ages 4–8 · 2023</p>
+        <h1 id="book-title">Sasha &amp; the City of Whispers.</h1>
+        <p class="sasha-credit"><strong>Written by Sara Van Horn · Illustrated by Itai Almor</strong></p>
+        <p class="sasha-intro">Meet Sasha, a fearless young artist whose imagination brings color to a monochromatic, overworked city. A story of curiosity, courage, and the power to create the world we need.</p>
+        <div class="sasha-actions">
+          <a class="paper-link" href="#read-book">Read the book ↓</a>
+          <a class="paper-link secondary" href="#get-a-copy">Get a copy</a>
         </div>
-        <div id="Enjoy"><h2>&#129321 Enjoy the full book below &#129321</h2></div>
-        <div id="SashaContainer">
-            <img id="LeftArrow" role="button" tabindex="0" alt="Previous page" class="clickable hover-twitch" src="/media/miscDrawings/LeftArrow.png">
-            <div id="SashaPageHolder">
-                <img id="SashaPage" class="full-width page" src="/media/sasha/SashaWeb-0.jpg">
-                <img id="SashaPageFreezer" class="full-width page" src="/media/sasha/SashaWeb-0.jpg">
-                <h3 id="PageNum">~</h3>
-            </div>
-            <img id="RightArrow" role="button" tabindex="0" alt="Next page" class="clickable hover-twitch" src="/media/miscDrawings/RightArrow.png">
+      </div>
+    </section>
+    <section class="sasha-reader" id="read-book" aria-labelledby="reader-heading">
+      <div class="reader-invitation">
+        <div><h2 id="reader-heading">Come into Sasha's city</h2><p>Read the full book below. Open a larger view for the little details.</p></div>
+        <img class="reader-storyteller" src="/media/sasha/storyteller.png" alt="" width="867" height="1162" loading="lazy">
+      </div>
+      <div class="reader-sheet" id="reader-sheet" aria-busy="false">
+        <img id="book-page" src="/media/sasha/SashaWeb-0.jpg" alt="Sasha and the City of Whispers — cover" width="1024" height="791">
+      </div>
+      <div class="reader-controls" id="reader-controls" hidden>
+        <button class="reader-arrow" id="previous-page" type="button" aria-label="Previous book page" disabled><img src="/media/miscDrawings/LeftArrow.png" alt="" width="56" height="32"></button>
+        <div class="reader-center"><p id="page-count" aria-live="polite">Cover · 1 of 36</p><button class="reader-enlarge" id="enlarge-page" type="button">Enlarge this page ↗</button></div>
+        <button class="reader-arrow" id="next-page" type="button" aria-label="Next book page"><img src="/media/miscDrawings/RightArrow.png" alt="" width="56" height="32"></button>
+      </div>
+      <p class="reader-status" id="reader-status" role="status" aria-live="polite"></p>
+      <button class="reader-retry" id="retry-page" type="button" hidden>Try loading again</button>
+      <noscript><p>Enable JavaScript to turn the pages. You can still read about the story and find a copy below.</p></noscript>
+    </section>
+    <section class="sasha-about" aria-label="About the story and book purchase">
+      <details>
+        <summary>About the story</summary>
+        <div class="about-copy"><p><strong>Sasha & the City of Whispers </strong>is Itai Almor's first picture book, written by Sara Van Horn and published in 2023 for children age 4-8. It tells the story of a fearless young girl whose penchant for art transforms the world she lives in. With fierce determination, Sasha ventures further than any have before to bring color to her monochromatic and overworked city!</p>
+<p>Sasha is an endearingly stubborn and unstoppably imaginative young artist. She's a fierce, female role model, whose dedication and curiosity will inspire young readers to believe in themselves, pursue their creativity and steward a healthier world.</p>
+<p>Sasha's story is cast in the context of human-caused climate change and the pains of a capitalist world. The desert she lives in is filled with towering piles of trash from a previous society (could it be ours?), and the people working in the factories don't have time for hugs or games or questions, only work, work, work.</p>
+<p>This ecological inflection is present enough to facilitate big conversations between children and grownups about waste, consumption and the planet but subtle enough to not overwhelm any audience. This is a story of hope! Readers will learn that everybody has the power to imagine and create the world they need no matter their size or the loudness of their nay-sayers.</p>
+          <img src="/media/sasha/SashaWeb-13.jpg" alt="An illustrated spread from Sasha and the City of Whispers" width="1024" height="791" loading="lazy">
         </div>
-        <img id="StoryTeller" src="/media/sasha/storyteller.png">
+      </details>
+      <div class="sasha-purchase" id="get-a-copy">
+        <h2>Bring Sasha to your home</h2>
+        <p>Available in hardcover and paperback. Ask your favorite local bookstore to order a copy, or find it on Amazon.</p>
+        <a class="paper-link" href="https://www.amazon.com/Sasha-City-Whispers-Sara-Horn/dp/B0BWD6CRCW/ref=tmm_hrd_swatch_0" target="_blank" rel="noopener noreferrer">Find a copy on Amazon ↗</a>
+      </div>
+    </section>
+  </main>
+  <div class="sasha-steps" aria-hidden="true"></div>
+  <footer><h3>© 2026 Itai Almor. All Rights Reserved.</h3></footer>
+  <dialog class="reader-dialog" id="book-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-toolbar">
+      <span id="dialog-title">Sasha · enlarged page</span>
+      <button id="zoom-page" type="button" aria-pressed="false">Zoom in</button>
+      <button id="close-reader" type="button" autofocus>Close ✕</button>
     </div>
-    <div id="Footer">
-
+    <div class="dialog-canvas" id="dialog-canvas"><img id="large-page" alt=""></div>
+    <div class="reader-controls">
+      <button class="reader-arrow" id="dialog-previous" type="button" aria-label="Previous enlarged book page"><img src="/media/miscDrawings/LeftArrow.png" alt="" width="56" height="32"></button>
+      <div class="reader-center"><p id="dialog-count" aria-live="polite"></p><p id="dialog-status" role="status"></p></div>
+      <button class="reader-arrow" id="dialog-next" type="button" aria-label="Next enlarged book page"><img src="/media/miscDrawings/RightArrow.png" alt="" width="56" height="32"></button>
     </div>
-   <!-- <object data="/media/sasha/ExportFullWithCoversForWebsite.pdf#view=Fit&toolbar=0" type="application/pdf"></object> -->
-    <!-- <iframe src="/media/sasha/ExportFullWithCoversForWebsite.pdf#toolbar=0#zoom=50%"></iframe> -->
-<footer><h3>© 2026 Itai Almor. All Rights Reserved.</h3></footer>
+  </dialog>
 </body>
 </html>
