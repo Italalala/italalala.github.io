@@ -21,10 +21,13 @@
     <!-- <script src="/dev/js/paintingsData.js"></script> -->
     <script src="/dev/js/paintings.js"></script>
 
+    <!-- Mobile overrides must follow the existing stylesheets. -->
+    <link rel="stylesheet" href="/dev/css/mobile.css">
+    <script src="/dev/js/mobile.js" defer></script>
 </head>
-<body class="full-width">
+<body class="full-width" data-page="paintings">
     <div id="TopBar" class="full-width">
-        <a href="/index.html"><img src="/media/miscPaintings/Back.png" id="Back"></a> 
+        <a href="/index.html"><img src="/media/miscPaintings/Back.png" id="Back" alt="Back to home"></a> 
         <div id="PaintingTitle"><img src="/media/miscPaintings/PaintingsTitle.png"></div>
         <div id="Instructions"><h3>It's HOT in Texas, and these paintings know what's up. Click a window to see who's home chilling in the A/C.</h3></div>
     </div>
@@ -34,7 +37,7 @@
         <div id="Sky">
         </div>
         <div id="SpotlightContainer">
-            <img id="CloseSpotlight" src="/media/Close.png" class="clickable">
+            <img id="CloseSpotlight" role="button" tabindex="0" alt="Close painting" src="/media/Close.png" class="clickable">
             <div id="SpotlightImage"></div>
             <div id="SpotlightDetails"></div>
         </div>
@@ -593,6 +596,6 @@
         </div>
     </div>
     
-</body>
 <footer><h3>© 2026 Itai Almor. All Rights Reserved.</h3></footer>
+</body>
 </html>
