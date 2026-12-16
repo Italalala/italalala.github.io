@@ -21,10 +21,13 @@
     <!-- <script src="/dev/js/paintingsData.js"></script> -->
     <script src="/dev/js/sasha.js"></script>
 
+    <!-- Mobile overrides must follow the existing stylesheets. -->
+    <link rel="stylesheet" href="/dev/css/mobile.css">
+    <script src="/dev/js/mobile.js" defer></script>
 </head>
-<body class="full-width">
+<body class="full-width" data-page="sasha">
     <div id="TopBar" class="full-width">
-        <div id="Back" class="clickable hover-twitch"></div>
+        <a id="Back" class="clickable hover-twitch" href="/index.html" aria-label="Back to home"></a>
         <div id="Title"></div>
     </div>
     <div id="Everything">
@@ -42,13 +45,13 @@
         </div>
         <div id="Enjoy"><h2>&#129321 Enjoy the full book below &#129321</h2></div>
         <div id="SashaContainer">
-            <img id="LeftArrow" class="clickable hover-twitch" src="/media/miscDrawings/LeftArrow.png">
+            <img id="LeftArrow" role="button" tabindex="0" alt="Previous page" class="clickable hover-twitch" src="/media/miscDrawings/LeftArrow.png">
             <div id="SashaPageHolder">
                 <img id="SashaPage" class="full-width page" src="/media/sasha/SashaWeb-0.jpg">
                 <img id="SashaPageFreezer" class="full-width page" src="/media/sasha/SashaWeb-0.jpg">
                 <h3 id="PageNum">~</h3>
             </div>
-            <img id="RightArrow" class="clickable hover-twitch" src="/media/miscDrawings/RightArrow.png">
+            <img id="RightArrow" role="button" tabindex="0" alt="Next page" class="clickable hover-twitch" src="/media/miscDrawings/RightArrow.png">
         </div>
         <img id="StoryTeller" src="/media/sasha/storyteller.png">
     </div>
@@ -57,6 +60,6 @@
     </div>
    <!-- <object data="/media/sasha/ExportFullWithCoversForWebsite.pdf#view=Fit&toolbar=0" type="application/pdf"></object> -->
     <!-- <iframe src="/media/sasha/ExportFullWithCoversForWebsite.pdf#toolbar=0#zoom=50%"></iframe> -->
-</body>
 <footer><h3>© 2026 Itai Almor. All Rights Reserved.</h3></footer>
+</body>
 </html>
