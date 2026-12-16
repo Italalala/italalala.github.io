@@ -14,7 +14,8 @@ body.sasha-page { margin: 0; height: auto; color: #382d27; background: #fff2d9; 
 .sasha-page p { margin: 0 0 20px; }
 .sasha-masthead { display: flex; align-items: center; justify-content: center; min-height: 150px; position: relative; padding: 18px 100px;
   background: #b83c1a url('/media/sasha/SashaBannerBackground2.png') center / cover; }
-.sasha-masthead .home-link { position: absolute; left: max(18px, calc((100% - 1180px) / 2)); top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 76px; min-height: 48px; }
+.sasha-masthead .home-link { position: absolute; left: max(18px, calc((100% - 1180px) / 2)); top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 76px; width: 11%; min-height: 48px; }
+.sasha-masthead .home-link img{width: 100%;}
 /* Restore the original selected arrow and 10-degree hover tilt.
    Keep translateY so the positioned link stays vertically centered. */
 .sasha-masthead .home-link::after {
@@ -25,9 +26,9 @@ body.sasha-page { margin: 0; height: auto; color: #382d27; background: #fff2d9; 
 .sasha-masthead .home-link:focus-visible img { opacity: 0; }
 .sasha-masthead .home-link:focus-visible::after { opacity: 1; }
 @media (hover: hover) and (pointer: fine) {
-  .sasha-masthead .home-link:hover { transform: translateY(-50%) rotate(10deg); }
+  .sasha-masthead .home-link:hover { transform: rotate(10deg); }
   .sasha-masthead .home-link:hover img { opacity: 0; }
-  .sasha-masthead .home-link:hover::after { opacity: 1; }
+  .sasha-masthead .home-link:hover::after { opacity: 1; width:100%}
 }
 @media (prefers-reduced-motion: reduce) {
   .sasha-masthead .home-link:is(:hover, :focus-visible) { transform: translateY(-50%); }
