@@ -31,6 +31,8 @@ body{
 #CVtext{
     width: 80%;
     margin: 0 5%;
+    border-bottom: 1pt solid gold;
+    padding: 15pt 0;
 }
 #IlloContainer{
     width: 33%;
@@ -39,15 +41,15 @@ body{
 #IlloContainer img{
     width:100%;
 }
+#ContactInfo{
+    border-bottom: 1pt solid gold;
+    padding-bottom: 15pt;
+}
 footer{
     background-image:url("/media/bioCV/BioFooter.png");
     background-size:cover;
     background-repeat:no-repeat;
     background-position:center;
     width:100%;
-    height: 100px;
-    footer: 0;
-}
-footer h3{
-    padding:18px;
+    height: 50px;
 }
