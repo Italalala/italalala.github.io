@@ -192,10 +192,17 @@ h1{
     margin-left:8%;
     align-self:center;
 }
+#FooterRight{
+    width:15%;
+    align-self:center;
+    display:flex;
+    margin-right:8%;
+    justify-content: space-evenly;
+}
 #BioLink{
     align-self:center;
-    width:6%;
-    margin-right:8%;
+    width:30%;
+    /*margin-right:8%;*/
     background-color:white;
     border-radius:10%;
     padding:4pt;
@@ -203,11 +210,11 @@ h1{
 }
 #MailLink{
     align-self:center;
-    width:4%;
+    width:30%;
 }
 #InstaLink{
     align-self:center;
-    width:4%;
+    width:30%;
 }
 footer{
     background-color:#e8e8e8;
