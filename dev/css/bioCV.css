@@ -45,5 +45,9 @@ footer{
     background-repeat:no-repeat;
     background-position:center;
     width:100%;
-    height: 50px;
+    height: 100px;
+    footer: 0;
+}
+footer h3{
+    padding:18px;
 }
