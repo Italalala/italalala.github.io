@@ -183,7 +183,7 @@ h1{
     height: 30%;
     display:flex;
     margin-top:-6%;
-    /* margin-right:5%; */
+    margin-right:5%;
     width:100%;
     justify-content: space-between;
 }
@@ -193,16 +193,15 @@ h1{
     align-self:center;
 }
 #FooterRight{
-    width:15%;
-    align-self:center;
     display:flex;
-    margin-right:8%;
-    justify-content: space-evenly;
+    width:20%;
+    justify-content: flex-end;
 }
 #BioLink{
     align-self:center;
-    width:30%;
-    /*margin-right:8%;*/
+    width:35%;
+    margin:4%;
+    margin-right:8%;
     background-color:white;
     border-radius:10%;
     padding:4pt;
@@ -210,11 +209,14 @@ h1{
 }
 #MailLink{
     align-self:center;
-    width:30%;
+    width:27%;
+    margin:2%;
 }
 #InstaLink{
     align-self:center;
-    width:30%;
+    width:22%;
+    margin:2%;
+    margin-right:10%;
 }
 footer{
     background-color:#e8e8e8;
