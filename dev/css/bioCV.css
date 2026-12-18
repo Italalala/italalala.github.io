@@ -1,0 +1,29 @@
+#Everything{
+    background-color:rgb(255, 230, 168);
+}
+#Page{
+    background-image:url("/media/bioCV/softwhitearea.png");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    display:flex;
+    justify-content:space-evenly;
+}
+#BioContainer{
+    width:45%;
+    margin:2.5%;
+}
+#IlloContainer{
+    width:30%;
+    margin:10%;
+}
+#IlloContainer img{
+    width:100%;
+}
+footer{
+    background-image:url("/media/bioCV/BioFooter.png");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    width:100%;
+}
