@@ -201,6 +201,14 @@ h1{
     padding:4pt;
     border: 2pt solid black;
 }
+#MailLink{
+    align-self:center;
+    width:4%;
+}
+#InstaLink{
+    align-self:center;
+    width:4%;
+}
 footer{
     background-color:#e8e8e8;
     color:black;
