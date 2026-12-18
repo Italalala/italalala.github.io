@@ -194,7 +194,7 @@ h1{
 }
 #FooterRight{
     display:flex;
-    width:20%;
+    width:25%;
     justify-content: flex-end;
 }
 #BioLink{
@@ -209,14 +209,14 @@ h1{
 }
 #MailLink{
     align-self:center;
-    width:27%;
-    margin:2%;
+    width:100%;
+    /* margin:2%; */
 }
 #InstaLink{
     align-self:center;
-    width:22%;
-    margin:2%;
-    margin-right:10%;
+    width:100%;
+    /* margin:2%;
+    margin-right:10%; */
 }
 footer{
     background-color:#e8e8e8;
