@@ -16,6 +16,7 @@ body{
     display: flex;
     justify-content: space-evenly;
     padding-top: 4%;
+    flex-flow:wrap;
 }
 #BioContainer{
     width: 60%;
