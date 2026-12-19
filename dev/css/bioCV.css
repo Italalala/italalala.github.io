@@ -44,6 +44,7 @@ body{
 #ContactInfo{
     border-bottom: 1pt solid gold;
     padding-bottom: 15pt;
+    margin-left:5%;
 }
 footer{
     background-image:url("/media/bioCV/BioFooter.png");
