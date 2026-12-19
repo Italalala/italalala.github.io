@@ -194,10 +194,18 @@ h1{
 }
 #FooterRight{
     display:flex;
-    width:25%;
+    width:22%;
     justify-content: flex-end;
+    margin-bottom:2%;
+}
+#FooterRight a{
+    display:flex;
+    align-self:center;
 }
 #BioLink{
+    width: 40%;
+}
+#BioIcon{
     align-self:center;
     width:35%;
     margin:4%;
@@ -208,11 +216,19 @@ h1{
     border: 2pt solid black;
 }
 #MailLink{
+    margin-right: 8%;
+    width: 30%;
+}
+#MailIcon{
     align-self:center;
     width:100%;
     /* margin:2%; */
 }
 #InstaLink{
+    margin-right: 6%;
+    width: 25%;
+}
+#InstaIcon{
     align-self:center;
     width:100%;
     /* margin:2%;
