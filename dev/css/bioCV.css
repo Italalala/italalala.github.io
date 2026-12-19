@@ -10,13 +10,15 @@ body{
 }
 #Page{
     background-image: url(/media/bioCV/softwhitearea.png);
-    background-size: cover;
+    background-size: 100% 100%;
     background-repeat: no-repeat;
     background-position: center;
     display: flex;
     justify-content: space-evenly;
     padding-top: 4%;
     flex-flow:wrap;
+    width: 90%;
+    margin: 0 5%;
 }
 #BioContainer{
     width: 60%;
@@ -52,9 +54,10 @@ h1{
 }
 footer{
     background-image:url("/media/bioCV/BioFooter.png");
-    background-size:cover;
+    background-size:100% 100%;
     background-repeat:no-repeat;
     background-position:center;
     width:100%;
     height: 50px;
+    color: wheat;
 }
