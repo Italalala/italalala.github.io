@@ -20,6 +20,10 @@ body{
     width: 90%;
     margin: 0 5%;
 }
+#Headshot{
+    width:25%;
+    margin-left:10%;
+}
 #BioContainer{
     width: 60%;
     margin: 2.5%;
