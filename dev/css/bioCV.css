@@ -2,7 +2,7 @@ body{
     background-color: rgb(255, 230, 168);
 }
 #Back{
-    width: 15%;
+    width: 25%;
     margin: 1% 4%;
 }
 #Everything{
@@ -53,6 +53,7 @@ h1{
     padding: 15pt 0;
     width: 95%;
     /* margin: 0 5%; */
+    font-family: 'IAHandwriting';
 }
 #CVtext{
     width: 90%;
