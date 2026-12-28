@@ -3,6 +3,10 @@
     src: url("/media/fonts/EbGaramondSmallcaps12Regular-eRBl.otf");
 }
 @font-face {
+    font-family: 'IAHandwriting';
+    src: url("/media/fonts/Iahandwriting-Regular.otf");
+}
+@font-face {
     font-family: 'Jetlag';
     src: url("/media/fonts/JetlagSlow-dMn6.otf");
 }
