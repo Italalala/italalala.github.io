@@ -6,13 +6,13 @@ body{
     justify-content: space-between;
 }
 #Back{
-    width: 25%;
+    width: 40%;
     margin: 1% 4%;
-    display:flex;
 }
 #Title{
     width:20%;
-    display:flex;
+    margin: 1%;
+    height: 100%;
 }
 #Everything{
     background-color:rgb(255, 230, 168);
@@ -79,8 +79,8 @@ h1{
     border-left: 11pt #80808026 double;
 }
 #IlloContainer{
-    width: 33%;
-    margin: -20% 0% -11% 34%;
+    width: 24%;
+    margin: -18% 0% 0% 52%;
 }
 #IlloContainer img{
     width:100%;
