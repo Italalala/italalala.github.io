@@ -59,17 +59,20 @@
     background-image: url("/media/editorialIllustration/notebook.png");
     background-size: cover;
     background-position: center;
-    background-repeat:no-repeat;
-    width:100%;
-    height:fit-content;
-    display:flex;
-    justify-content:space-around;
-    align-content:flex-start;
+    background-repeat: no-repeat;
+    width: 100%;
+    max-width: 100vw;
+    /* height: fit-content; */
+    display: flex;
+    justify-content: space-around;
+    max-height: 100vh;
 }
 #SpotlightImage{
-    width:60%;
-    margin:5% 0 5% 2%;
-    border:2pt black solid;
+    width: auto;
+    max-width: 80vw;
+    max-height: 100vh;
+    margin: 5% 0 5% 2%;
+    border: 2pt black solid;
 }
 #SpotlightDetails{
     margin: 5% 4% 0 0;
