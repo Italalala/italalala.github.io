@@ -1,9 +1,18 @@
 body{
     background-color: rgb(255, 230, 168);
 }
+#TopBar{
+    display:flex;
+    justify-content: space-between;
+}
 #Back{
     width: 25%;
     margin: 1% 4%;
+    display:flex;
+}
+#Title{
+    width:20%;
+    display:flex;
 }
 #Everything{
     background-color:rgb(255, 230, 168);
