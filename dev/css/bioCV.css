@@ -16,6 +16,7 @@ body{
 }
 #Everything{
     background-color:rgb(255, 230, 168);
+    background-image: url('/media/bioCV/background5.png');
 }
 #Page{
     background-image: url(/media/bioCV/softwhitearea.png);
