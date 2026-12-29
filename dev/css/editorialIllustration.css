@@ -66,7 +66,7 @@
     display: flex;
     justify-content: space-around;
     max-height: 100vh;
-    margin:5% 0;
+    margin:5% 0 5% 2%;
 }
 #SpotlightImage{
     width: auto;
