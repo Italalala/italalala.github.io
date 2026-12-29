@@ -66,12 +66,13 @@
     display: flex;
     justify-content: space-around;
     max-height: 100vh;
+    margin:5% 0;
 }
 #SpotlightImage{
     width: auto;
     max-width: 80vw;
     max-height: 100vh;
-    margin: 5% 0 5% 2%;
+    /* margin: 5% 0 5% 2%; */
     border: 2pt black solid;
 }
 #SpotlightDetails{
