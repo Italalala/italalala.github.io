@@ -34,9 +34,9 @@ body{
     background-color: rgb(255, 230, 168);
 }
 #Headshot{
-    display:none;
     width:25%;
     margin-left:60%;
+    margin-top:-45%
 }
 #NameTag{
     display: flex;
